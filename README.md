@@ -1,16 +1,86 @@
-## Hi there 👋
+# Hi, I'm Ayush Rajput 👋
 
-<!--
-**Ayush01-kumar/Ayush01-kumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Developer | Computer Science Engineering Student
 
-Here are some ideas to get you started:
+I enjoy building practical software applications and exploring how things work behind the scenes. My interests include full-stack development, backend engineering, database management, and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Computer Science Engineering Student
+- 💻 Building applications with React.js, JavaScript, Node.js and Express.js
+- 🗄️ Working with PostgreSQL, MongoDB and Prisma ORM
+- 🐍 Practicing Data Structures & Algorithms using Python
+- 🚀 Developing real-world projects and exploring software architecture
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css" />
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=react,tailwind" />
+</p>
+
+### Backend Development
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+</p>
+
+### Databases
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma" />
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,npm" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+### 1. ExpressGuard
+A reusable Express.js middleware toolkit designed to simplify common backend development tasks.
+
+### 2. StockTrack
+An inventory and order management API focused on product, stock and order operations.
+
+### 3. LinkedIn Clone
+A frontend application inspired by LinkedIn, exploring React components and interactive interfaces.
+
+### 4. Meme Factory
+An interactive React application exploring API integration, local storage and infinite scrolling.
+
+### 5. Ghibli API Project
+A React application exploring API fetching and dynamic component rendering.
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Backend Development
+- Database Design and Optimization
+- Data Structures and Algorithms
+- Software Architecture and System Development
+
+---
+
+## 💡 Areas of Interest
+
+- Full-Stack Web Development
+- REST API Development
+- Database Management
+- Software Engineering
+- Problem Solving
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in learning, collaborating and building interesting software projects.
+
+
