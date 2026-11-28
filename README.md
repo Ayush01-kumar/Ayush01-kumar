@@ -1,5 +1,9 @@
 # Hi, I'm Ayush Rajput 👋
 
+<p align="center">
+  <img src="./ayush-developer-coding.gif" width="100%" />
+</p>
+
 ### Full-Stack Developer | Computer Science Engineering Student
 
 I enjoy building practical software applications and exploring how things work behind the scenes. My interests include full-stack development, backend engineering, database management, and problem-solving.
