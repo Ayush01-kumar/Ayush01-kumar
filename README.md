@@ -45,60 +45,69 @@ I enjoy building practical software applications and exploring how things work b
 
 ---
 
+<!-- ================= GITHUB CONTRIBUTION STREAK ================= -->
 
-<h2 align="center">📊 Live Developer Metrics</h2>
-
-<p align="center">
-  <img src="./profile-summary-card-output/blueberry/0-profile-details.svg" width="100%" alt="Profile Details" />
-</p>
-
-<table align="center">
-  <tr>
-    <td width="50%">
-      <img src="./profile-summary-card-output/blueberry/1-repos-per-language.svg" width="100%" alt="Languages by Repository" />
-    </td>
-    <td width="50%">
-      <img src="./profile-summary-card-output/blueberry/2-most-commit-language.svg" width="100%" alt="Most Used Languages" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img src="./profile-summary-card-output/blueberry/3-stats.svg" width="100%" alt="GitHub Stats" />
-    </td>
-    <td width="50%">
-      <img src="./profile-summary-card-output/blueberry/4-productive-time.svg" width="100%" alt="Productive Time" />
-    </td>
-  </tr>
-</table>
 <h2 align="center">🔥 GitHub Contribution Streak</h2>
 
-<!-- KEEP YOUR EXISTING STREAK IMAGE CODE HERE -->
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=Ayush01-kumar&theme=tokyonight&background=1a1b27&ring=70a5fd&fire=bf91f3&currStreakLabel=bf91f3&sideLabels=70a5fd&dates=38bdae&currStreakNum=bf91f3&sideNums=70a5fd"
+    alt="GitHub Contribution Streak"
+    width="100%"
+  />
+</p>
 
+<br/>
+
+<!-- ================= LIVE DEVELOPER METRICS ================= -->
 
 <h2 align="center">📊 Live Developer Metrics</h2>
 
 <p align="center">
-  <img src="./profile-summary-card-output/blueberry/0-profile-details.svg" width="100%" />
+  <img
+    src="./profile-summary-card-output/blueberry/0-profile-details.svg"
+    alt="Profile Details"
+    width="100%"
+  />
 </p>
 
 <table align="center">
   <tr>
     <td width="50%">
-      <img src="./profile-summary-card-output/blueberry/1-repos-per-language.svg" width="100%" />
+      <img
+        src="./profile-summary-card-output/blueberry/1-repos-per-language.svg"
+        alt="Languages by Repository"
+        width="100%"
+      />
     </td>
     <td width="50%">
-      <img src="./profile-summary-card-output/blueberry/2-most-commit-language.svg" width="100%" />
+      <img
+        src="./profile-summary-card-output/blueberry/2-most-commit-language.svg"
+        alt="Languages by Commit"
+        width="100%"
+      />
     </td>
   </tr>
   <tr>
     <td width="50%">
-      <img src="./profile-summary-card-output/blueberry/3-stats.svg" width="100%" />
+      <img
+        src="./profile-summary-card-output/blueberry/3-stats.svg"
+        alt="GitHub Statistics"
+        width="100%"
+      />
     </td>
     <td width="50%">
-      <img src="./profile-summary-card-output/blueberry/4-productive-time.svg" width="100%" />
+      <img
+        src="./profile-summary-card-output/blueberry/4-productive-time.svg"
+        alt="Productive Time"
+        width="100%"
+      />
     </td>
   </tr>
 </table>
+
+<br/>
+
 
 
 ## 🚀 Featured Projects
