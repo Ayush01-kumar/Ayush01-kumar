@@ -53,7 +53,7 @@ I enjoy building practical software applications and exploring how things work b
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush01-kumar&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&custom_title=Most%20Used%20Languages"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush01-kumar&layout=compact&theme=tokyonight&langs_count=8&custom_title=Most%20Used%20Languages&border_color=FFFFFF"
     height="180"
     alt="Most Used Languages"
   />
