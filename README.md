@@ -70,6 +70,35 @@ I enjoy building practical software applications and exploring how things work b
     </td>
   </tr>
 </table>
+<h2 align="center">🔥 GitHub Contribution Streak</h2>
+
+<!-- KEEP YOUR EXISTING STREAK IMAGE CODE HERE -->
+
+
+<h2 align="center">📊 Live Developer Metrics</h2>
+
+<p align="center">
+  <img src="./profile-summary-card-output/blueberry/0-profile-details.svg" width="100%" />
+</p>
+
+<table align="center">
+  <tr>
+    <td width="50%">
+      <img src="./profile-summary-card-output/blueberry/1-repos-per-language.svg" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="./profile-summary-card-output/blueberry/2-most-commit-language.svg" width="100%" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="./profile-summary-card-output/blueberry/3-stats.svg" width="100%" />
+    </td>
+    <td width="50%">
+      <img src="./profile-summary-card-output/blueberry/4-productive-time.svg" width="100%" />
+    </td>
+  </tr>
+</table>
 
 
 ## 🚀 Featured Projects
