@@ -58,6 +58,14 @@ I enjoy building practical software applications and exploring how things work b
     alt="Most Used Languages"
   />
 </p>
+### 🔥 Contribution Streak
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=Ayush01-kumar&theme=tokyonight&border=FFFFFF&hide_border=false&timezone=Asia%2FKolkata"
+    alt="GitHub Contribution Streak"
+  />
+</p>
 
 ## 🚀 Featured Projects
 
