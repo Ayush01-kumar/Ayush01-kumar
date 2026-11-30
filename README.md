@@ -45,15 +45,13 @@ I enjoy building practical software applications and exploring how things work b
 
 ---
 
----
-
-## 📊 GitHub Analytics
+                                                ## 📊 GitHub Analytics
 
 <p align="center">
   <img
-    src="https://ghstats.dev/api/card?username=Ayush01-kumar&theme=tokyonight"
+    src="https://github-readme-stats.vercel.app/api?username=Ayush01-kumar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
     height="180"
-    alt="GitHub Stats"
+    alt="Ayush's GitHub Stats"
   />
 </p>
 
