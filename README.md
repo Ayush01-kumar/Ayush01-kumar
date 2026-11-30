@@ -45,6 +45,18 @@ I enjoy building practical software applications and exploring how things work b
 
 ---
 
+---
+
+## 📊 GitHub Analytics
+
+<p align="center">
+  <img
+    src="https://ghstats.dev/api/card?username=Ayush01-kumar&theme=tokyonight"
+    height="180"
+    alt="GitHub Stats"
+  />
+</p>
+
 ## 🚀 Featured Projects
 
 ### 1. ExpressGuard
