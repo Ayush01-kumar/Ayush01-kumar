@@ -45,14 +45,10 @@ I enjoy building practical software applications and exploring how things work b
 
 ---
 
-                                                ## 📊 GitHub Analytics
+## 📊 GitHub Analytics
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Ayush01-kumar&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-    height="180"
-    alt="Ayush's GitHub Stats"
-  />
+  <img src="https://github-readme-stats.vercel.app/api?username=Ayush01-kumar&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 ## 🚀 Featured Projects
