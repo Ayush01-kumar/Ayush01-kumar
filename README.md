@@ -45,36 +45,32 @@ I enjoy building practical software applications and exploring how things work b
 
 ---
 
-## 📊 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ayush01-kumar&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ayush01-kumar&layout=compact&theme=tokyonight&langs_count=8&custom_title=Most%20Used%20Languages&border_color=FFFFFF"
-    height="180"
-    alt="Most Used Languages"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=Ayush01-kumar&theme=tokyonight&border=FFFFFF&hide_border=false&timezone=Asia%2FKolkata"
-    alt="GitHub Contribution Streak"
-  />
-</p>
 
 <h2 align="center">📊 Live Developer Metrics</h2>
 
 <p align="center">
-  <img
-    src="./profile-summary-card-output/tokyonight/0-profile-details.svg"
-    width="100%"
-    alt="Live Developer Metrics"
-  />
+  <img src="./profile-summary-card-output/blueberry/0-profile-details.svg" width="100%" alt="Profile Details" />
 </p>
+
+<table align="center">
+  <tr>
+    <td width="50%">
+      <img src="./profile-summary-card-output/blueberry/1-repos-per-language.svg" width="100%" alt="Languages by Repository" />
+    </td>
+    <td width="50%">
+      <img src="./profile-summary-card-output/blueberry/2-most-commit-language.svg" width="100%" alt="Most Used Languages" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="./profile-summary-card-output/blueberry/3-stats.svg" width="100%" alt="GitHub Stats" />
+    </td>
+    <td width="50%">
+      <img src="./profile-summary-card-output/blueberry/4-productive-time.svg" width="100%" alt="Productive Time" />
+    </td>
+  </tr>
+</table>
+
 
 ## 🚀 Featured Projects
 
